@@ -4,7 +4,7 @@ Welcome to the Warehouse-Manager wiki!
 一套工具仓库管理系统（Tool Warehouse System，TWS）。
 TWS 主要分为两个部分：
 第一部分是员工与工具信息管理系统（Employ and Tool Management System，ETMS），详细记录工具的借、还与工具状态，员工可以通过内网（Intranet）查询自己工具的借还情况，并发出对贵重工具的请求。对于本地没有的特殊工具，员工可以使用ETMS通过互联网在总公司或各个子公司的仓库中查找特定工具，并发出借用该工具的请求。
-第二部分是一个仓库的实时管理系统（Warehouse Management System，WMS），位于总公司和每个子公司的工具仓库，在提取具体工具时，用户需要到具体的工具仓库进行工具的提取（也可以在工具仓库现场借工具）。仓库的工具借用过程的示意图如下所示：
+第二部分是一个仓库的实时管理系统（Warehouse Management System，WMS），位于总公司和每个子公司的工具仓库，在提取具体工具时，用户需要到具体的工具仓库进行工具的提取（也可以在工具仓库现场借工具）。
 
 
 
